@@ -1,0 +1,284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-image: url(https://static.vecteezy.com/system/resources/previews/070/335/910/non_2x/dark-green-trading-chart-background-with-candlestick-bars-and-financial-growth-graph-perfect-for-finance-investment-cryptocurrency-stock-market-and-business-design-themes-vector.jpg);
+  padding: 20px;
+  text-align: center;
+  color: white;
+  animation: fadeIn 1s ease-in-out;
+}
+
+nav a {
+  margin: 0 30px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  transition: color 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+  color: #A8E6A3;
+  transform: translateY(-2px);
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+.hero {
+  padding: 80px 20px;
+  background: #F1FFF4;
+  text-align: center;
+  animation: fadeUp 1.2s ease-in-out;
+}
+
+.hero-img,
+.hero img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  object-fit: cover;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.hero-img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 106, 61, 0.25);
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px;
+  flex-wrap: wrap;
+  animation: fadeIn 1.4s ease-in-out;
+}
+
+.card {
+  background: white;
+  width: 260px;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #ccebd3;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fadeUp 1s ease;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0px 12px 25px rgba(0, 106, 61, 0.2);
+  background: #E8FBEA;
+}
+
+.card img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  transition: transform 0.3s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 24px;
+  background: #00994D;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s ease, transform 0.2s;
+}
+
+.btn:hover {
+  background: #007A3D;
+  transform: translateY(-3px);
+}
+
+.container {
+  width: 85%;
+  max-width: 1000px;
+  margin: 40px auto;
+  line-height: 1.7;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+h2 {
+  color: #006A3D;
+  margin-bottom: 12px;
+  animation: fadeIn 1.2s;
+}
+
+.service-box {
+  border: 1px solid #ccebd3;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  animation: fadeUp 1s ease-in-out;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-box:hover {
+  transform: translateX(5px);
+  box-shadow: 0 10px 20px rgba(0, 106, 61, 0.15);
+  background: #E8FBEA;
+}
+
+.service-box img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+
+.service-box:hover img {
+  transform: scale(1.1);
+}
+
+.page-banner {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  max-height: 350px;
+  object-fit: cover;
+  animation: fadeIn 1.4s ease;
+  box-shadow: 0 5px 15px rgba(0, 106, 61, 0.1);
+}
+
+.team {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+  justify-content: center;
+  align-items: center;
+  animation: fadeUp 1.2s;
+}
+
+.team img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.team img:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 10px 25px rgba(0, 106, 61, 0.25);
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border-radius: 6px;
+  border: 1px solid #a6d9b5;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+form input:focus, form textarea:focus {
+  border: 1px solid #00994D;
+  box-shadow: 0 0 8px rgba(0, 153, 77, 0.3);
+}
+
+footer {
+  background-image: url(https://static.vecteezy.com/system/resources/previews/070/335/910/non_2x/dark-green-trading-chart-background-with-candlestick-bars-and-financial-growth-graph-perfect-for-finance-investment-cryptocurrency-stock-market-and-business-design-themes-vector.jpg);
+  padding: 15px;
+  color: white;
+  text-align: center;
+  margin-top: 40px;
+  animation: fadeIn 1.5s ease;
+}
+
+@media (max-width: 768px) {
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .team {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .team img {
+    margin-bottom: 10px;
+  }
+
+  .service-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img {
+    max-width: 350px;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+li {
+  font-size: 16px;
+}
+
+li img {
+  height: 150px;
+  width: 150px;
+}
+
+body{
+  background-color: #f5fbf7;
+}
+
+h1 {
+  margin-bottom: 19px;
+  font-size: 3rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeSlide 2s ease forwards;
+  animation-delay: 0.5s; 
+}
+
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  50% {
+    opacity: 0.5;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
